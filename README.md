@@ -22,6 +22,7 @@ AI가 의심되는 문제를 찾아도 바로 말하지 않습니다. 내가 먼
 | 파일 | 내용 | 옮기는 방법 |
 |---|---|---|
 | `common.md` | 모든 프로젝트에 쓰는 규칙 8개 | `~/.claude/CLAUDE.md`에 넣는다 |
+| `claude-project.md` | Claude 앱의 프로젝트로 개발할 때 쓰는 작업 순서 | 프로젝트 지침 칸에 붙여 넣는다 |
 | `template/CLAUDE.md` | 프로젝트 설명과 작업 규칙 | `< >` 빈칸을 채운다 |
 | `template/.claude/rules/pr.md` | PR 본문 형식, 리뷰에 답하는 방법 | 거의 그대로 쓴다 |
 | `template/.claude/rules/ui.md` | 화면 파일을 다룰 때 `DESIGN.md`를 읽게 하는 연결 | `DESIGN.md`가 있을 때만 쓴다 |
