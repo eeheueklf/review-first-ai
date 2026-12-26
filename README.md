@@ -45,7 +45,14 @@ https://github.com/eeheueklf/ai-guidelines 의 template을 이 프로젝트에 �
 
 승인한 뒤에는 지침만 바꾸는 PR 하나로 올립니다. 이미 `.claude/settings.json`이 있으면 덮어쓰지 말고 훅 부분만 합칩니다.
 
-리뷰를 연습할 프로젝트가 아니라면 `CLAUDE.md`의 "리뷰 전", "리뷰 후" 구분을 빼고 한 번에 보고받는 편이 간단합니다.
+**옮기기 전에 확인할 것**
+
+- `.gitignore`가 `.claude/`를 막고 있으면 규칙 파일이 커밋되지 않습니다. `.claude/*`, `!.claude/rules/`, `!.claude/skills/`로 바꿉니다. 훅도 쓰려면 `!.claude/hooks/`, `!.claude/settings.json`을 더합니다.
+- `.github/pull_request_template.md`가 있으면 `pr.md`와 양식이 둘이 됩니다. 하나만 남깁니다.
+- 개발용 실행 명령이 실제 데이터를 쓰는지 봅니다. 쓴다면 AI가 실행하지 않게 적습니다.
+- 클라우드에서 실행하는 Claude는 내 컴퓨터의 `~/.claude/CLAUDE.md`를 읽지 못합니다. `claude-project.md`를 함께 씁니다.
+
+리뷰를 연습할 프로젝트가 아니라면 `CLAUDE.md`의 "리뷰 전", "리뷰 후" 구분을 빼고 한 번에 보고받는 편이 간단합니다. 그렇게 고쳐 쓴 예는 [MARS](https://github.com/eeheueklf/MARS)의 `CLAUDE.md`에 있습니다.
 
 ## 라이선스
 
