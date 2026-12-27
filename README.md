@@ -34,7 +34,6 @@ AI가 코드에서 문제를 발견하더라도 리뷰가 끝날 때까지는 �
 | `template/.claude/skills/verify/` | 코드 변경 후 검증 절차 | 명령어와 경로 작성 |
 | `template/.claude/hooks/`, `settings.json` | 답변을 마칠 때 변경된 파일 표시 (Node.js 필요) | 그대로 사용 |
 | `template/docs/design/README.md` | 설계 문서 템플릿 | 그대로 사용 |
-| `examples/ddingTown/` | [띵타운](https://github.com/eeheueklf/ddingTown)에서 사용하는 규칙 원문 (2026-12-26 기준) | 참고용 |
 
 ## 적용하기
 
