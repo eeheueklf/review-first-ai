@@ -33,7 +33,6 @@ AI가 코드에서 문제를 발견하더라도 리뷰가 끝날 때까지는 �
 | `template/.claude/rules/ui.md` | 화면 작업 시 `DESIGN.md`를 참고하도록 하는 규칙 | `DESIGN.md`가 있는 프로젝트에서 사용 |
 | `template/.claude/skills/verify/` | 코드 변경 후 검증 절차 | 명령어와 경로 작성 |
 | `template/.claude/hooks/`, `settings.json` | 답변을 마칠 때 변경된 파일 표시 (Node.js 필요) | 그대로 사용 |
-| `template/docs/design/README.md` | 설계 문서 템플릿 | 그대로 사용 |
 
 ## 적용하기
 
@@ -42,7 +41,7 @@ AI가 코드에서 문제를 발견하더라도 리뷰가 끝날 때까지는 �
 ```text
 https://github.com/eeheueklf/review-first-ai 의 template을 이 프로젝트에 적용하려고 해. 아직 파일은 수정하지 마.
 
-1. 저장소의 CLAUDE.md, AGENTS.md, .claude 폴더, PR 양식, 설계 문서를 찾아.
+1. 저장소의 CLAUDE.md, AGENTS.md, .claude 폴더, PR 양식을 찾아.
 2. 기존 규칙과 template이 겹치거나 충돌하는 부분을 표로 정리해.
 3. 실제 코드를 확인해서 채울 수 있는 빈칸은 채워서 보여 줘. 확인할 수 없는 항목은 비워 두고 질문해.
 4. 적용할 파일과 제외할 파일을 제안한 뒤 작업을 멈춰.
