@@ -41,7 +41,7 @@ AI가 코드에서 문제를 발견하더라도 리뷰가 끝날 때까지는 �
 파일을 복사하기 전에 적용할 프로젝트에서 AI에게 다음 작업을 요청합니다.
 
 ```text
-https://github.com/eeheueklf/ai-guidelines 의 template을 이 프로젝트에 적용하려고 해. 아직 파일은 수정하지 마.
+https://github.com/eeheueklf/review-first-ai 의 template을 이 프로젝트에 적용하려고 해. 아직 파일은 수정하지 마.
 
 1. 저장소의 CLAUDE.md, AGENTS.md, .claude 폴더, PR 양식, 설계 문서를 찾아.
 2. 기존 규칙과 template이 겹치거나 충돌하는 부분을 표로 정리해.
